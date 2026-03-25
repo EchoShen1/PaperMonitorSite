@@ -1,0 +1,32 @@
+# Web Framework
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+pydantic==2.9.0
+pydantic-settings==2.5.0
+
+# Database
+sqlalchemy==2.0.35
+alembic==1.13.3
+
+# Telegram Bot
+python-telegram-bot==21.6
+
+# Web Scraping
+beautifulsoup4==4.12.3
+requests==2.32.3
+httpx==0.27.2
+feedparser==6.0.11
+
+# Scheduler
+apscheduler==3.10.4
+
+# LLM (OpenAI-compatible client)
+openai==1.51.0
+
+# Authentication
+pyjwt==2.9.0
+python-multipart==0.0.12
+
+# Utilities
+python-dotenv==1.0.1
+pytz==2024.2

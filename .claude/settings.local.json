@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod:*)",
+      "Bash(python3:*)",
+      "Bash(tail -100 *.log)",
+      "Bash(ls -lt *.log)"
+    ]
+  }
+}
